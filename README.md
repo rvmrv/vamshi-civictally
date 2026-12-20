@@ -23,3 +23,7 @@ Open http://127.0.0.1:8080. Tests rebuild the client. Deploy dist as a static si
 ## Scope
 
 Votes are public. The poll can stall if an eligible voter abstains. Roles are simulated, with no wallet or external network. State clears on reload. Use sample data only. Independent AI-assisted portfolio work without a third-party audit. Do not use for real funds or protected records.
+
+## Practical walkthrough
+
+Vote as Ari, repeat the vote and try as Visitor. Finish the poll with Bea and Cam. The contract enforces one vote per eligible address. All three voters must participate before the result is final. Export the event log as JSON before resetting the session.
