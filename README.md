@@ -27,3 +27,7 @@ Votes are public. The poll can stall if an eligible voter abstains. Roles are si
 ## Practical walkthrough
 
 Vote as Ari, repeat the vote and try as Visitor. Finish the poll with Bea and Cam. The contract enforces one vote per eligible address. All three voters must participate before the result is final. Export the event log as JSON before resetting the session.
+
+## Continuous checks
+
+[Verification runs](https://github.com/rvmrv/vamshi-civictally/actions/workflows/verify.yml) test this repository on changes and check the public deployment daily.
