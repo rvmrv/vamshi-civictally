@@ -1,0 +1,1 @@
+export const catalog=[["ballot","Ballot","Community voting","Choose a funding priority with three eligible voters and inspect a public tally.","Votes are public. The poll can stall if an eligible voter abstains."]];
